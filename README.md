@@ -1,6 +1,16 @@
 # Petar Dzhunov
 
-I'm a **full-stack software developer** at **Accedia**, based in Ruse, Bulgaria. My background is in Artificial Intelligence, but most of my day-to-day work is full-stack product engineering: building features, fixing bugs, tracing issues in existing codebases, and making the software I work on more reliable.
+I'm a **full-stack software developer** at **Accedia**, based in Ruse, Bulgaria, with a background in **Artificial Intelligence**. AI-assisted development is my primary way of working: I use AI tools and agentic workflows across most of my day-to-day engineering, from understanding a codebase and investigating bugs to implementing features and writing tests.
+
+## How I work with AI
+
+AI is a core part of my development workflow, not an occasional helper.
+
+- **Day-to-day development** — I use AI-assisted and agentic coding workflows for most of my work, from first investigation to implementation.
+- **Codebase understanding** — I use AI to navigate existing systems quickly, find the relevant code, and assess the impact of a change.
+- **Debugging** — AI helps me explore hypotheses and trace issues faster; I confirm the root cause in the code before acting on it.
+- **Implementation and review** — I use AI for features, refactoring, tests, and review support, keeping each change small and understandable.
+- **Verification** — Tests, CI/CD, and careful review keep the output reliable. I take responsibility for the result and make sure I can explain it.
 
 ## What I work on
 
@@ -20,20 +30,14 @@ I'm a **full-stack software developer** at **Accedia**, based in Ruse, Bulgaria.
 
 ## How I approach engineering
 
-I prefer understanding the problem before reaching for a solution. In practice, that means reading the existing code carefully, tracing an issue to its root cause, and making changes that are small enough to review and safe to maintain. I value clear communication and software that another developer can pick up without unnecessary context.
-
-I use AI tools where they genuinely help with investigation, code navigation, and repetitive work. I see them as part of the workflow, not as a replacement for understanding the result.
+I prefer understanding the problem before reaching for a solution. In practice, that means reading the existing code carefully, tracing an issue to its root cause, and making changes that are small enough to review and safe to maintain. With AI handling much of the legwork, I focus on clear communication, sound decisions, and software that another developer can pick up without unnecessary context.
 
 ## Current focus
 
+- Making AI-assisted development my default, in a practical and verifiable way
 - Building dependable full-stack applications that stay simple to operate
-- Using AI-assisted development in a practical, verifiable way
-- Learning from production issues and turning them into better tests and safer releases
+- Turning production issues into better tests and safer releases
 - Exploring local-first and offline-capable web applications
-
-## Selected work
-
-**[personal-nutrition-pwa](https://github.com/PetyrDzhunov/personal-nutrition-pwa)** — a local-first Bulgarian nutrition PWA built with React, TypeScript, and SQLite WASM. It works offline, keeps all user data on the device, and is covered by automated tests and a CI/CD pipeline. The app is available at [petyrdzhunov.github.io/personal-nutrition-pwa](https://petyrdzhunov.github.io/personal-nutrition-pwa/).
 
 ## Connect
 
