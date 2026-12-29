@@ -34,7 +34,9 @@ I prefer understanding the problem before reaching for a solution. In practice, 
 
 ## Current focus
 
-- Making AI-assisted development my default, in a practical and verifiable way
+- Using AI-assisted development as my default workflow, in a practical and verifiable way
+- Learning new AI techniques and tools
+- Strengthening my system design skills with a product-oriented mindset
 - Building dependable full-stack applications that stay simple to operate
 - Turning production issues into better tests and safer releases
 - Exploring local-first and offline-capable web applications
