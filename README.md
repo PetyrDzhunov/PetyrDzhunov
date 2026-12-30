@@ -35,6 +35,7 @@ I prefer understanding the problem before reaching for a solution. In practice, 
 ## Projects
 
 - **[BonusMind](https://bonusmind.bg)** — A demo project: an AI learning assistant in Bulgarian for children aged 10–14, with a parent portal and built-in safety rules. Built with NestJS, Prisma, and Expo.
+- **[RAG, explained by running it](https://rag-explained-lxuz.onrender.com/)** — An interactive demo of how AI search finds its answers: keyword search, vector embeddings, re-ranking, and measured retrieval quality, with every step explained. Built with TypeScript, React, and Transformers.js, running entirely in the browser ([code](https://github.com/PetyrDzhunov/rag-explained)).
 
 ## Current focus
 
