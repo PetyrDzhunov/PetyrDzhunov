@@ -32,6 +32,10 @@ AI is a core part of my development workflow, not an occasional helper.
 
 I prefer understanding the problem before reaching for a solution. In practice, that means reading the existing code carefully, tracing an issue to its root cause, and making changes that are small enough to review and safe to maintain. With AI handling much of the legwork, I focus on clear communication, sound decisions, and software that another developer can pick up without unnecessary context.
 
+## Projects
+
+- **[BonusMind](https://bonusmind.bg)** — A demo project: an AI learning assistant in Bulgarian for children aged 10–14, with a parent portal and built-in safety rules. Built with NestJS, Prisma, and Expo.
+
 ## Current focus
 
 - Using AI-assisted development as my default workflow, in a practical and verifiable way
