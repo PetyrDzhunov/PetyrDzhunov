@@ -37,6 +37,7 @@ I prefer understanding the problem before reaching for a solution. In practice, 
 - **[BonusMind](https://bonusmind.bg)** — A demo project: an AI learning assistant in Bulgarian for children aged 10–14, with a parent portal and built-in safety rules. Built with NestJS, Prisma, and Expo.
 - **[RAG, explained by running it](https://rag-explained-lxuz.onrender.com/)** — An interactive demo of how AI search finds its answers: keyword search, vector embeddings, re-ranking, and measured retrieval quality, with every step explained. Built with TypeScript, React, and Transformers.js, running entirely in the browser ([code](https://github.com/PetyrDzhunov/rag-explained)).
 - **[A multi-agent pipeline you can break](https://multi-agent-pipeline-jdzl.onrender.com/)** — A planner picks reviewers for your text, they work in parallel, and a judge checks their reports. Break any agent and watch the others recover through retries, time limits, and fallbacks. Built with TypeScript, LangGraph, and React ([code](https://github.com/PetyrDzhunov/multi-agent-pipeline)).
+- **[Browser agent](https://browser-agent-jsk0.onrender.com/)** — Give it a goal in plain words and watch it search and read the web in a real browser. It names its sources, and a separate AI check compares the answer with them before the goal counts as met. Built with TypeScript, Effect, Playwright, and Claude ([code](https://github.com/PetyrDzhunov/browser-agent)).
 
 ## Current focus
 
